@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NYC Restaurants</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>NYC Restaurants</h1>
+    <p class="subtitle">A curated list of favorites across the city</p>
+  </header>
+
+  <main>
+    <div class="controls">
+      <input
+        type="text"
+        id="search"
+        placeholder="Search restaurants..."
+        autocomplete="off"
+      />
+      <select id="filter-neighborhood">
+        <option value="">All Neighborhoods</option>
+      </select>
+      <select id="filter-cuisine">
+        <option value="">All Cuisines</option>
+      </select>
+    </div>
+
+    <div id="restaurant-count" class="count"></div>
+
+    <div id="grid" class="grid"></div>
+
+    <p id="empty-state" class="empty-state" hidden>No restaurants match your filters.</p>
+  </main>
+
+  <footer>
+    <p>Last updated: <span id="last-updated"></span></p>
+  </footer>
+
+  <script src="restaurants.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
